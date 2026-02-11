@@ -1,0 +1,18 @@
+[project]
+name = "prusa-camera"
+version = "0.1.0"
+description = "Polls a PrusaLink printer, captures camera snapshots, and uploads to Prusa Connect during prints"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "pytest>=9.0.2",
+    "responses>=0.25.8",
+    "ruff>=0.14.13",
+    "types-requests>=2.32.4.20260107",
+]
